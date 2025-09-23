@@ -1,2 +1,2 @@
-# SC_302_Documentacion_MN_Nombre
+# SC_302_Documentacion_MN_Carlos
 Esta	es	mi	primera	práctica	con	GitHub
